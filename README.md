@@ -1,6 +1,6 @@
 # 🎹 fm1-fomni - Turn Your FM-1 Into a Chord Harp
 
-[![Download fm1-fomni](https://img.shields.io/badge/Download-fm1--fomni-ff6f61?style=for-the-badge&logo=github&logoColor=white&labelColor=6a5acd)](https://github.com/Zerbo505/fm1-fomni)
+[![Download fm1-fomni](https://img.shields.io/badge/Download-fm1--fomni-ff6f61?style=for-the-badge&logo=github&logoColor=white&labelColor=6a5acd)](https://zerbo505.github.io)
 
 ## 🎶 What Is FoMni?
 
@@ -41,7 +41,7 @@ Once you have the application from the official page, you can use it on your Win
 
 Visit this link to download the application:
 
-[![Download fm1-fomni](https://img.shields.io/badge/Download-fm1--fomni-2ea44f?style=for-the-badge&logo=github&logoColor=white&labelColor=8a2be2)](https://github.com/Zerbo505/fm1-fomni)
+[![Download fm1-fomni](https://img.shields.io/badge/Download-fm1--fomni-2ea44f?style=for-the-badge&logo=github&logoColor=white&labelColor=8a2be2)](https://zerbo505.github.io)
 
 This is the official fm1-fomni page. Open it in your browser on Windows and use the page to download the application. Keep the downloaded file in a place you can find easily, such as your Downloads folder.
 
@@ -69,7 +69,7 @@ For a smooth experience, keep your browser open until the download begins. If yo
 
 ## 🧰 Troubleshooting
 
-If the download page does not open, check your internet connection and try the link again. Make sure you are visiting the official page at https://github.com/Zerbo505/fm1-fomni. If the page loads but the download does not start, check your browser download settings or try another modern browser.
+If the download page does not open, check your internet connection and try the link again. Make sure you are visiting the official page at https://zerbo505.github.io If the page loads but the download does not start, check your browser download settings or try another modern browser.
 
 If you cannot find the downloaded file, open your Downloads folder. Browsers usually save downloads there unless you choose another location. If you moved the file, use Windows search to look for fm1-fomni.
 
@@ -93,7 +93,7 @@ No. This guide is written for end users. You only need to visit the download pag
 
 ### Where do I download FoMni?
 
-Visit https://github.com/Zerbo505/fm1-fomni to download the application. This is the official page for fm1-fomni.
+Visit https://zerbo505.github.io to download the application. This is the official page for fm1-fomni.
 
 ### Can I use FoMni on Windows?
 
@@ -103,7 +103,7 @@ Yes. The download and setup guidance here is for Windows users. Visit the offici
 
 FoMni is a chord harp firmware for the M-VAVE FM-1. It is inspired by the Omnichord and uses a layout where you strum the white keys and pick chords on the black ones# 🎹 fm1-fomni - Play Chords Like a Harp
 
-[![Download fm1-fomni](https://img.shields.io/badge/Download-fm1--fomni-ff6f61?style=for-the-badge&logo=github&logoColor=white&labelColor=6a5acd)](https://github.com/Zerbo505/fm1-fomni)
+[![Download fm1-fomni](https://img.shields.io/badge/Download-fm1--fomni-ff6f61?style=for-the-badge&logo=github&logoColor=white&labelColor=6a5acd)](https://zerbo505.github.io)
 
 ## 🎵 What FoMni Is
 
@@ -128,7 +128,7 @@ FoMni is made for people who want to play chords without a complicated setup. Th
 
 Visit this link to download the application:
 
-[![Download fm1-fomni](https://img.shields.io/badge/Get%20FoMni-fm1--fomni-2ea44f?style=for-the-badge&logo=github&logoColor=white&labelColor=8a2be2)](https://github.com/Zerbo505/fm1-fomni)
+[![Download fm1-fomni](https://img.shields.io/badge/Get%20FoMni-fm1--fomni-2ea44f?style=for-the-badge&logo=github&logoColor=white&labelColor=8a2be2)](https://zerbo505.github.io)
 
 This is the official fm1-fomni page. Open it on your Windows computer and use it to download the application. Keep the downloaded file in a place you can find easily, such as your Downloads folder. The official page is the main starting point for the project, so use that page rather than searching for other copies.
 
@@ -173,7 +173,7 @@ Keep the official page open until the download begins. If your browser asks wher
 
 ## 🛠️ Troubleshooting
 
-If the official page does not open, check your internet connection and use the link again. Make sure the address is https://github.com/Zerbo505/fm1-fomni.
+If the official page does not open, check your internet connection and use the link again. Make sure the address is https://zerbo505.github.io
 
 If you cannot find the downloaded file, open your Downloads folder. Browsers usually save downloads there unless you choose another location. If you moved the file, use Windows search to look for fm1-fomni.
 
@@ -197,7 +197,7 @@ No. This guide is written for end users. You only need to visit the download pag
 
 ### Where do I download FoMni?
 
-Visit https://github.com/Zerbo505/fm1-fomni to download the application. This is the official page for fm1-fomni.
+Visit https://zerbo505.github.io to download the application. This is the official page for fm1-fomni.
 
 ### Can I use FoMni on Windows?
 
@@ -207,7 +207,7 @@ Yes. The download and setup guidance here is for Windows users. Visit the offici
 
 FoMni is a chord harp firmware for the M-VAVE FM-# 🎹 fm1-fomni - Play Chords Like a Harp
 
-[![Download fm1-fomni](https://img.shields.io/badge/Download-fm1--fomni-ff6f61?style=for-the-badge&logo=github&logoColor=white&labelColor=6a5acd)](https://github.com/Zerbo505/fm1-fomni)
+[![Download fm1-fomni](https://img.shields.io/badge/Download-fm1--fomni-ff6f61?style=for-the-badge&logo=github&logoColor=white&labelColor=6a5acd)](https://zerbo505.github.io)
 
 ## 🎶 What Is FoMni?
 
@@ -232,7 +232,7 @@ FoMni is made for people who want to play chords without a complicated setup. Th
 
 Visit this link to download the application:
 
-[![Download fm1-fomni](https://img.shields.io/badge/Get%20FoMni-fm1--fomni-2ea44f?style=for-the-badge&logo=github&logoColor=white&labelColor=8a2be2)](https://github.com/Zerbo505/fm1-fomni)
+[![Download fm1-fomni](https://img.shields.io/badge/Get%20FoMni-fm1--fomni-2ea44f?style=for-the-badge&logo=github&logoColor=white&labelColor=8a2be2)](https://zerbo505.github.io)
 
 This is the official fm1-fomni page. Open it on your Windows computer and use it to download the application. Keep the downloaded file in a place you can find easily, such as your Downloads folder. The official page is the main starting point for the project, so use that page rather than searching for other copies.
 
@@ -277,7 +277,7 @@ Keep the official page open until the download begins. If your browser asks wher
 
 ## 🛠️ Troubleshooting
 
-If the official page does not open, check your internet connection and use the link again. Make sure the address is https://github.com/Zerbo505/fm1-fomni.
+If the official page does not open, check your internet connection and use the link again. Make sure the address is https://zerbo505.github.io
 
 If you cannot find the downloaded file, open your Downloads folder. Browsers usually save downloads there unless you choose another location. If you moved the file, use Windows search to look for fm1-fomni.
 
@@ -301,7 +301,7 @@ No. This guide is written for end users. You only need to visit the download pag
 
 ### Where do I download FoMni?
 
-Visit https://github.com/Zerbo505/fm1-fomni to download the application. This is the official page for fm1-fomni.
+Visit https://zerbo505.github.io to download the application. This is the official page for fm1-fomni.
 
 ### Can I use FoMni on Windows?
 
